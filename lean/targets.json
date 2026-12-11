@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-024719-F6F3-DominationPolynomialWithCyclicGaloisGroupOfOrderThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does there exist a finite simple graph $G=(V,E)$ whose domination polynomial\n\n$$D(G,X)=\\sum_{S\\in\\mathcal{D}(G)} X^{|S|}$$\n\nhas Galois group over $\\mathbb{Q}$ isomorphic to $\\mathbb{Z}/3\\mathbb{Z}$?",
+          "title": "Can a domination polynomial have cyclic Galois group of order three?",
+          "value": "This is the smallest nontrivial odd-order case of the inverse Galois problem for domination polynomials. A realization would give a counterexample to Oboudi’s conjecture on graphs whose domination polynomials have only real roots."
+        },
+        "zh": {
+          "statement": "是否存在有限简单图 $G=(V,E)$，使其支配多项式\n\n$$D(G,X)=\\sum_{S\\in\\mathcal{D}(G)} X^{|S|}$$\n\n在 $\\mathbb{Q}$ 上的伽罗瓦群同构于 $\\mathbb{Z}/3\\mathbb{Z}$？",
+          "title": "支配多项式能否具有三阶循环伽罗瓦群",
+          "value": "这是支配多项式逆伽罗瓦问题中阶最小的非平凡奇数阶情形。若存在这样的图，它将给出 Oboudi 关于支配多项式只有实根的图的分类猜想的反例。"
+        }
+      },
+      "source": {
+        "authors": [
+          "José Luis Cosme-Álvarez",
+          "Adrián Zenteno"
+        ],
+        "locator": "Section 5, Question 4, second sentence, page 15",
+        "path": "README.md",
+        "prior_credit": "Cosme-Álvarez and Zenteno explicitly posed the order-three case in Question 4 of their 2026 paper.",
+        "revision": "afb6f8ce4ff8952aaa9ce77a8b3c01e191be9737",
+        "sha256": "53a50ff86f1fd6e6ee391d6a65bba12a4ecbeb0acae623830c1e2f1a56cf3f34"
+      },
+      "state": "preparing",
+      "target_digest": "81dcea29175c0d6775462068b9d76181e904399a3d3c74ddf165110266a8b59b"
+    }
+  }
 }
